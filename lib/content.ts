@@ -1772,6 +1772,17 @@ export const content = {
         imageProfile: "",
         whatsappUrl: "", // add WhatsApp link e.g. "https://wa.me/351..."
       },
+      {
+        slug: "natalie",
+        name: "Natalie Montoya",
+        specialty: "CranioSacral Therapist, Somatic Therapist & Yoga Teacher",
+        bio: "I work with people whose bodies are still holding what their minds have tried to move past: stress, old patterns, the feeling of never quite switching off. Through CranioSacral Therapy and somatic work, I help your nervous system find its way back to safety so tension can release and new patterns can take root. My sessions are structured and attuned to you, and they draw on my own journey of healing. This is an invitation to come home to yourself and feel steadier, lighter and more like you.",
+        tags: ["CranioSacral Therapy", "Emotional Release", "Belief Rewiring", "Yoga"],
+        image: "/practitioners/natalie.jpg",
+        imageProfile: "",
+        imageObjectPosition: "center 30%",
+        whatsappUrl: "",
+      },
     ],
     joinCta: {
       headline: "Want to join our practitioner community?",
