@@ -1616,7 +1616,7 @@ export const content = {
         practitioner: "Kat & Octavia",
         price: "€45 early bird, then €55",
         type: "Ceremony",
-        bookingUrl: "https://octaviahamilton.com/retreats/the-sisterhood-the-energy-of-becoming",
+        bookingUrl: "https://sisterhood-gathering-library.lovable.app",
         bookingLabel: "Book now →",
       },
       {
